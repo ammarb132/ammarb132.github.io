@@ -1,9 +1,9 @@
 # Current state
 
-- **Goal:** Refresh the canonical site with approved light-theme app captures and clearer included on-device AI wording.
-- **Working state:** Reviewed local refresh ready for the owner-authorized deployment.
-- **Updated:** Six authentic light captures from signed native build 86, the approved refined icon and resized derivatives, AI copy, privacy wording, cache versions, and preview labels for the upcoming app update.
-- **Release note:** The public App Store listing is older than build 86, so the hero and feature showcase are labeled as previews.
-- **Next step:** Publish the reviewed update, then verify deployed assets. Latest owner request authorizes website publication and App Store 1.0.6 submission.
+The live site is served by GitHub Pages from the repository root on `main` in `ammarb132/ammarb132.github.io`. The separate `sibomate-site` project publishes under a subpath.
 
-- **Verification:** All six 1206×2622 native captures; 1320×2868 opaque App Store posters; desktop1440/mobile390 rendered with no broken images or horizontal overflow. Approved refined mascot now used in header/footer, favicon, app icon and social-share image. JSON-LD content unchanged; its CSP hash corrected to match existing text.
+The local branch `draft/free-journal-site-refresh` revises the homepage and tracker guide. It explains free core journaling, private on-device AI, optional cloud providers and the one-week Premium trial for eligible subscribers. U.S. prices match the Apple listing checked December 12, 2026.
+
+The App Store currently lists 1.0.6. The draft explicitly labels the Trends and Atlas section as a 1.0.9 preview. Its weekly Trends image comes from the native seven-week fixture replay. The original homepage and tracker captures remain in the released-feature sections.
+
+Next step is owner review. Verify the public app version and offer terms again before publishing or changing the preview label.

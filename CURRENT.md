@@ -8,4 +8,4 @@ The draft previews 1.0.9 with mobile and desktop layouts for day, week and month
 
 Desktop at 1280 px and mobile at 390 px passed layout, image and guide navigation checks. Next step is owner review alongside the App Store candidate. Verify the public app version and offer terms again before publishing the launch copy.
 
-The 30-second journal tour opens on request, with a text alternative and no video preload. The local preview passed 1280px and 390px browser checks for playback, close, reset and overflow. The privacy page explains opt-in sharing of the last exchange. Refresh the preview status copy when 1.0.9 goes live.
+The 30-second journal tour opens on request, with a text alternative and no video preload. The local preview passed 1280px and 390px browser checks for playback, close, reset and overflow. The privacy page explains opt-in sharing of the last exchange. The homepage now uses the redesigned Today, meal, History, reviewed answer and report screens. All five 720px WebP images loaded at 390px and 1280px with no page overflow. Publish only after confirming the public update is downloadable.

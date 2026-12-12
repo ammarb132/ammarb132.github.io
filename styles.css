@@ -187,6 +187,7 @@ h2 { font-size: clamp(2.75rem, 5vw, 5.4rem); line-height: .98; margin: 20px 0; }
 .release-preview p, .guide-page p { max-width: 62ch; color: var(--ink-soft); line-height: 1.65; }
 .release-preview .release-status { margin-top: 2rem; border-top: 1px solid var(--line); padding-top: 1rem; font-size: .875rem; }
 .release-preview figure, .guide-device { justify-self: center; margin: 0; }
+.hero-preview-link { display: inline-flex; margin-top: 1rem; }
 .release-preview-screens {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -194,7 +195,7 @@ h2 { font-size: clamp(2.75rem, 5vw, 5.4rem); line-height: .98; margin: 20px 0; }
   align-items: start;
 }
 .release-preview-screens figure { width: 100%; max-width: 260px; }
-.release-preview-screens figcaption {
+.release-preview-screens figcaption, .guide-device figcaption {
   color: var(--ink-soft);
   text-align: center;
   margin-top: .75rem;

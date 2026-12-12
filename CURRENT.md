@@ -4,6 +4,6 @@ The live site is served by GitHub Pages from the repository root on `main` in `a
 
 The local branch `draft/free-journal-site-refresh` revises the homepage and tracker guide. It explains free core journaling, private on-device AI, optional cloud providers and the one-week Premium trial for eligible subscribers. U.S. prices match the Apple listing checked December 12, 2026.
 
-The draft previews 1.0.9 with mobile and desktop layouts for day, week and month Trends, repeat-meal review, Ask SiboMate charts, and the Community Atlas. The guide shows the redesigned Today screen. The native chart capture is from build 124 and the Trends and Today screens use the same fictional journal. On-device generation uses Apple’s model where available. Charts and reviewed answers remain usable without model access.
+The draft previews 1.0.9 with mobile and desktop layouts for day, week and month Trends, repeat-meal review, Ask SiboMate charts, reviewed questions, opt-in public source search, and the Community Atlas. The guide shows the redesigned Today screen. The native chart capture is from build 124 and the Trends and Today screens use the same fictional journal. On-device generation uses Apple’s model where available. Charts and reviewed answers remain usable without model access.
 
 Desktop at 1280 px and mobile at 390 px passed layout, image and guide navigation checks. Next step is owner review alongside the App Store candidate. Verify the public app version and offer terms again before publishing the launch copy.

@@ -240,3 +240,14 @@ h2 { font-size: clamp(2.75rem, 5vw, 5.4rem); line-height: .98; margin: 20px 0; }
 @media (prefers-reduced-motion: reduce) {
   .mobile-nav, .menu-toggle > span { transition: none; }
 }
+
+.hero-preview-link + .hero-preview-link { margin-inline-start: 1.2rem; }
+#journal-film { margin: auto; padding: 0; border: 0; border-radius: 22px; color: var(--ink); background: var(--cream); width: min(92vw, 500px, 63dvh); max-height: 94dvh; overflow: auto; }
+#journal-film::backdrop { background: rgba(8, 29, 26, .76); }
+#journal-film video { display: block; width: 100%; height: auto; aspect-ratio: 4/5; }
+#journal-film form { display: flex; justify-content: space-between; align-items: center; padding: 6px 16px; gap: 8px; }
+#journal-film button, #journal-film summary { font: inherit; color: var(--teal-deep); cursor: pointer; background: none; border: 0; padding: 12px 4px; }
+#journal-film details { padding: 0 16px; }
+#journal-film p { line-height: 1.5; padding-bottom: 16px; }
+body:has(#journal-film[open]) { overflow: hidden; }
+@media (max-width: 440px) { .hero-preview-link + .hero-preview-link { display: flex; margin-inline-start: 0; width: fit-content; } }

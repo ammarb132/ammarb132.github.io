@@ -27,7 +27,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css?v=6" />
+    <link rel="stylesheet" href="styles.css?v=7" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -98,7 +98,8 @@
               <a class="text-link" href="sibo-symptom-tracker.html">Explore the free journal <span>→</span></a>
             </div>
             <div class="hero-note"><span class="lock-icon">⌁</span> Free journal · No account required</div>
-            <a class="text-link hero-preview-link" href="#release-preview">Preview the 1.0.9 update <span>↓</span></a>
+            <a class="text-link hero-preview-link" href="journal-demo.mp4" data-film-open>Watch the 30-second tour <span aria-hidden="true">▶</span></a>
+            <a class="text-link hero-preview-link" href="#release-preview">What’s new <span>↓</span></a>
           </div>
           <div class="hero-visual reveal reveal-delay">
             <div class="visual-grid" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
@@ -244,6 +245,11 @@
         <div class="footer-bottom"><span>© 2026 SiboMate</span><span>For education, not diagnosis or treatment.</span></div>
       </footer>
     </div>
-    <script src="script.js?v=2"></script>
+    <dialog id="journal-film" aria-labelledby="film-name">
+      <form method="dialog"><strong id="film-name">A week in SiboMate</strong><button autofocus aria-label="Close video">Close</button></form>
+      <video controls playsinline preload="none" poster="journal-poster.jpg" width="864" height="1080" aria-label="SiboMate journal tour with fictional entries" aria-describedby="film-description" src="journal-demo.mp4"></video>
+      <details><summary>Read the tour</summary><p id="film-description">The video uses fictional entries and instrumental music. Log salmon and raita for dinner. Rate bloating from zero to four. Compare ratings over time and ask for a seven-day chart. Gaps mean no rating was logged. Edit the meal in History, then export a PDF for your next appointment. Logging is free. Eligible U.S. monthly and annual subscribers can try Premium free for seven days. It renews at the plan price unless canceled.</p></details>
+    </dialog>
+    <script src="script.js?v=3"></script>
   </body>
 </html>

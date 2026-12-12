@@ -35,3 +35,20 @@
     revealItems.forEach((item) => item.classList.add('is-visible'));
   }
 })();
+
+(() => {
+  const dialog = document.querySelector('#journal-film');
+  const video = dialog?.querySelector('video');
+  if (!video || !dialog.showModal) return;
+  document.querySelector('[data-film-open]')?.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    dialog.showModal();
+    video.play().catch(() => { /* Native playback controls remain available. */ });
+  });
+  dialog.addEventListener('close', () => {
+    video.pause();
+    video.currentTime = 0;
+    dialog.querySelector('details').open = false;
+  });
+})();

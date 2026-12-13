@@ -254,3 +254,10 @@ body:has(#journal-film[open]) { overflow: hidden; }
 
 .version-note { max-width: 46ch; margin-top: 1rem; color: var(--teal-deep); font-size: .9rem; line-height: 1.5; }
 .hero-note { font-size: .8rem; }
+.store-badge { display: inline-block; width: fit-content; max-width: 100%; flex: none; border-radius: 10px; }
+.store-badge img { display: block; width: 168px; max-width: 100%; height: auto; }
+.store-badge:focus-visible { outline: 3px solid var(--teal); outline-offset: 5px; }
+@media (max-width: 620px) {
+  .hero-actions, .guide-actions { align-items: flex-start; margin-top: 1.25rem; gap: 1.1rem; }
+  .hero { padding-top: 2rem; }
+}
